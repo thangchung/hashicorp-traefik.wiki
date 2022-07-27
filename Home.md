@@ -5,9 +5,16 @@
 - More about `Traefix` + `Postgres` Job on Nomad: https://github.dev/fmeringdal/do-hashicorp-cluster
 - Deep knowledge in proxy: https://medium.com/navin-nair/practical-hashicorp-nomad-and-consul-a-little-more-than-hello-world-part-1-991d2a54fd64
 
+- https://github.com/servian/hashiqube
+  - https://adri-v.medium.com/just-in-time-nomad-running-traefik-on-hashiqube-7d6dfd8ef9d8 with Traefix
+- Service Mesh with Consul Connect: https://blog.knoldus.com/how-to-connect-hashicorp-consul-connect-and-service-mesh/
 
 # Presentation
+- https://storiesfromtheherd.com/just-in-time-nomad-80f57cd403ca
+- https://medium.com/hashicorp-engineering/hashicorp-nomad-from-zero-to-wow-1615345aa539
+- https://wilsonmar.github.io/hashicorp-consul/
 - Get to know `Consul`: https://hashicorp.github.io/field-workshops-consul/slides/multi-cloud/consul-oss/index.html#1
+- Nomad reference architecture: https://learn.hashicorp.com/tutorials/nomad/production-reference-architecture-vm-with-consul
 - https://speakerdeck.com/diptanu/taming-the-public-and-private-clouds-with-nomad
 - How nomad is different from k8s: https://www.hashicorp.com/blog/a-kubernetes-user-s-guide-to-hashicorp-nomad
 - Amazing article about building MSA with `nomad` and `Consul`: https://leezhenghui.github.io/microservices/2018/10/10/build-a-scalable-system-basics.html
