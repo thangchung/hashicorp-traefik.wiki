@@ -1,7 +1,7 @@
 - We might need `terraform` to provision this stack on GCP: https://github.com/picatz/terraform-google-nomad
 - 1. Really, like this simple approach, we can do a POC (Consul + YARP transformation): https://github.com/cecilphillip/yarp-samples/tree/master/src/CodeConfigSample
 - 2. `ConsulClient` in this repo might be used to get started very simple first: https://github.dev/evgenirusev/Distributed-eStore
-- 3. Then this advanced for doing `ConsulClient`: https://github.dev/snatch-dev/Convey
+- 3. Then this advanced for doing `ConsulClient`: https://github.dev/snatch-dev/Convey and reference for some beauty charts: https://github.com/devmentors/Pacco
 - More about `Traefix` + `Postgres` Job on Nomad: https://github.dev/fmeringdal/do-hashicorp-cluster
 - Deep knowledge in proxy: https://medium.com/navin-nair/practical-hashicorp-nomad-and-consul-a-little-more-than-hello-world-part-1-991d2a54fd64
 
