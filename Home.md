@@ -25,5 +25,7 @@
 - https://speakerdeck.com/diptanu/taming-the-public-and-private-clouds-with-nomad
 - How nomad is different from k8s: https://www.hashicorp.com/blog/a-kubernetes-user-s-guide-to-hashicorp-nomad
 
+- https://github.dev/fhemberger/nomad-demo
 - https://github.dev/nand0p/nomadic
+- https://github.com/jippi/awesome-nomad
 
